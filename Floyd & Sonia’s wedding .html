@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title><!-- EDIT: Shown on browser tab -->Sonia & Floyd — Save the Date</title>
+  <!-- EDIT: Google fonts (you can change families below) -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- =============================================
+       HERO / HEADER
+       EDIT: Names, date, location & photo
+       ============================================= -->
+  <header class="hero" id="home">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow"><!-- EDIT: Small top label -->Save the Date</p>
+      <h1><!-- EDIT: Couple names -->Sonia & Floyd</h1>
+      <p class="subtitle"><!-- EDIT: Date & Location -->Saturday, 19th September 2026 • Chigwell, Essex</p>
+      <div id="countdown" class="countdown" aria-label="Countdown to wedding"></div>
+      <a href="#rsvp" class="btn">RSVP</a> <!-- EDIT: Button text if needed -->
+    </div>
+    <!-- EDIT: Replace the photo by swapping the filename below.
+         Put your image in /assets and update the src path. -->
+    <img src="assets/sonia-floyd.jpg" alt="Sonia and Floyd" class="hero-photo"/>
+  </header>
+
+  <!-- EDIT: Navigation items. Add/remove links as needed -->
+  <nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#story">Our Story</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#venue">Venue</a>
+    <a href="#details">Details</a>
+    <a href="#travel">Travel</a>
+    <a href="#faq">FAQ</a>
+    <a href="#rsvp" class="rsvp-link">RSVP</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#registry">Registry</a>
+  </nav>
+
+  <main>
+    <!-- =============================================
+         STORY
+         EDIT: Short paragraph about you both
+         ============================================= -->
+    <section id="story" class="section">
+      <h2>Our Story</h2>
+      <p>
+        <!-- EDIT: Replace with your own story text -->
+        From friendship to forever — Sonia & Floyd are tying the knot! Join us in
+        celebrating love, laughter, and a lifetime of adventures.
+      </p>
+    </section>
+
+    <!-- =============================================
+         SCHEDULE
+         EDIT: Times & descriptions
+         ============================================= -->
+    <section id="schedule" class="section cards">
+      <h2>Schedule</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Ceremony</h3>
+          <p><strong><!-- EDIT: Time -->2:00 PM</strong> • <!-- EDIT: Location -->Chigwell, Essex</p>
+          <p><!-- EDIT: Notes -->Arrive a little early to be seated.</p>
+        </article>
+        <article class="card">
+          <h3>Drinks & Photos</h3>
+          <p><strong>3:30 PM</strong> • Gardens & Lounge</p>
+          <p>Prosecco, canapés, and candid smiles.</p>
+        </article>
+        <article class="card">
+          <h3>Reception</h3>
+          <p><strong>5:30 PM</strong> • Ballroom</p>
+          <p>Speeches, dinner, and dancing the night away.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =============================================
+         VENUE
+         EDIT: Address, parking, dress note link
+         ============================================= -->
+    <section id="venue" class="section split">
+      <div>
+        <h2>Venue</h2>
+        <p>
+          <!-- EDIT: Add full address & parking details when ready -->
+          Chigwell, Essex — a beautiful setting for a late-summer celebration.
+          Exact address and parking details will be shared with your formal invitation.
+        </p>
+        <ul class="bullets">
+          <li>Dress code: See <a href="#details">Details</a></li>
+          <li>Colour palette: Peach, champagne gold, and soft neutrals</li>
+          <li>Children welcome at the reception</li>
+        </ul>
+      </div>
+      <!-- EDIT: Replace this with a Google Map embed if you have the exact address -->
+      <div class="map-placeholder" role="img" aria-label="Map placeholder">
+        Map / Address will appear here.
+      </div>
+    </section>
+
+    <!-- =============================================
+         DETAILS
+         EDIT: Gifts + Dress Code
+         ============================================= -->
+    <section id="details" class="section">
+      <h2>Details</h2>
+      <div class="cards card-grid">
+        <article class="card">
+          <h3>Gifts</h3>
+          <p><!-- EDIT: Gift wording -->
+            Your presence is present enough. If you wish to give, a <strong>monetary gift</strong> would be greatly appreciated.
+          </p>
+          <!-- EDIT: Replace the link below with your real Honeyfund/Prezola/Patchwork URL -->
+          <a class="btn" href="https://www.honeyfund.com" target="_blank" rel="noopener">Give a Gift</a>
+          <p class="tiny" style="margin-top:.5rem;color:#6f6b66">
+            You can also bring a card on the day if you prefer.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Dress Code</h3>
+          <p><!-- EDIT: Dress code wording -->
+            <strong>Elegant &amp; Smart</strong> — please dress to celebrate with us in timeless style.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =============================================
+         TRAVEL
+         EDIT: Transport & hotel suggestions
+         ============================================= -->
+    <section id="travel" class="section">
+      <h2>Travel & Stay</h2>
+      <p>
+        <!-- EDIT: Add hotel list and transport tips -->
+        We’ll share nearby hotel suggestions and local transport tips closer to the date.
+        For now, plan for <strong>Chigwell (Essex)</strong> — easily accessible from London.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>By Car</h3>
+          <p>Parking available on site (details to follow).</p>
+        </article>
+        <article class="card">
+          <h3>By Train</h3>
+          <p>Central Line (London Underground) serves nearby stations.</p>
+        </article>
+        <article class="card">
+          <h3>Stay</h3>
+          <p>We’ll list a few hotel blocks with discount codes soon.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =============================================
+         FAQ
+         EDIT: Add/adjust Q&As as needed
+         ============================================= -->
+    <section id="faq" class="section">
+      <h2>FAQs</h2>
+      <details>
+        <summary>Can I bring a plus-one?</summary>
+        <p>Please check your invitation — if space allows, we’ll be delighted to include them.</p>
+      </details>
+      <details>
+        <summary>What about dietary requirements?</summary>
+        <p>Let us know in the RSVP form and we’ll ensure you’re well looked after.</p>
+      </details>
+      <details>
+        <summary>Are children invited?</summary>
+        <p>Children are welcome at the reception.</p>
+      </details>
+    </section>
+
+    <!-- =============================================
+         RSVP
+         EDIT: Deadline date & fields
+         ============================================= -->
+    <section id="rsvp" class="section rsvp">
+      <h2>RSVP</h2>
+      <p>Please RSVP by <strong><!-- EDIT: Deadline -->1st July 2026</strong>. Kindly fill in the form below.</p>
+      <!-- EDIT: For live submissions, connect to Google Forms or Formspree, then set "action" to your endpoint -->
+      <form id="rsvp-form" action="#" method="POST" onsubmit="return handleRSVP(event)">
+        <div class="grid">
+          <label>Guest name(s)
+            <input type="text" name="name" placeholder="e.g. Andrea Johnson" required/>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="you@example.com" required/>
+          </label>
+          <label>Attending?
+            <select name="attending" required>
+              <option value="">Select one</option>
+              <option value="yes">Joyfully accept</option>
+              <option value="no">Regretfully decline</option>
+            </select>
+          </label>
+          <label>Number of guests
+            <input type="number" name="guests" min="1" max="6" value="1" required/>
+          </label>
+          <label>Dietary needs
+            <input type="text" name="dietary" placeholder="Vegetarian, halal, allergies, etc."/>
+          </label>
+          <label>Song request
+            <input type="text" name="song" placeholder="We’ll try to add it to the playlist!"/>
+          </label>
+        </div>
+        <label>Message (optional)
+          <textarea name="message" rows="3" placeholder="Anything else we should know?"></textarea>
+        </label>
+        <button type="submit" class="btn">Send RSVP</button>
+        <p class="tiny">This demo form shows a success message in-page. For live submissions, connect to a Google Form or a service like Formspree.</p>
+      </form>
+      <div id="rsvp-success" class="success" role="status" aria-live="polite" hidden>
+        Thank you! Your RSVP has been recorded.
+      </div>
+    </section>
+
+    <!-- =============================================
+         GALLERY
+         EDIT: Add more <img> blocks pointing to files in /assets
+         ============================================= -->
+    <section id="gallery" class="section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/sonia-floyd.jpg" alt="Sonia & Floyd" />
+        <!-- EDIT: Duplicate the line above and change the filename to add more images -->
+      </div>
+    </section>
+
+    <!-- =============================================
+         REGISTRY
+         EDIT: Replace or remove if not needed
+         ============================================= -->
+    <section id="registry" class="section">
+      <h2>Registry</h2>
+      <p>Your presence is our greatest gift. If you’d like to bless us further, we’ll share registry links here soon.</p>
+      <ul class="registry-list">
+        <li><a href="#" aria-disabled="true">John Lewis Registry (coming soon)</a></li>
+        <li><a href="#" aria-disabled="true">Amazon Registry (coming soon)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><!-- EDIT: Footer text -->With love, Sonia & Floyd — 19•09•26</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
